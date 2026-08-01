@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flower World</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="bg-dark text-light p-0 m-0">
+     
+<header class="bg-dark text-light py-3 border-bottom border-secondary shadow-sm">
+  <div class="container d-flex align-items-center justify-content-between flex-wrap gap-3">
+    
+    <h1 id="movingTitle" class="h3 m-0 fw-bold text-warning d-flex align-items-center gap-2">
+        Flower World
+    </h1>
+
+    <div class="d-flex gap-3">
+      <a href="#" class="text-light text-decoration-none fw-bold border-bottom border-warning pb-1">Home</a>
+      <a href="javascript:void(0)" class="text-light text-decoration-none fw-bold   pb-1 text-decoration-none">Flowers</a>
+      <a href="javascript:void(0)" class="text-light text-decoration-none fw-bold   pb-1text-decoration-none">About Us</a>
+    </div>
+
+    <div class="d-flex align-items-center gap-2 col-12 col-md-auto" style="max-width: 300px;">
+      <input type="search" id="searchInput" class="form-control bg-dark text-light border-secondary shadow-none" placeholder="Search flowers...">
+      <button type="button" id="searchBtn" class="btn btn-warning fw-bold text-dark px-3">Search</button>
+    </div>
+
+  </div>
+</header>
+
+  <div id="myCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      
+      <div class="carousel-item active bg-danger text-white p-5 text-center">
+        <h1 class="display-4 fw-bold">Red Roses</h1>
+        <p class="lead">Beautiful and fresh roses for every occasion.</p>
+        <a href="https://google.com" target="_blank" class="btn btn-outline-dark" id="myLink">Click</a>
+      </div>
+
+      <div class="carousel-item bg-primary text-white p-5 text-center">
+        <h1 class="display-4 fw-bold">Yellow Tulips</h1>
+        <p class="lead">Bring sunshine into your home and garden.</p>
+        <a href="https://google.com" target="_blank" class="btn btn-outline-dark" id="myLink1">Visit Link</a>
+      </div>
+
+      <div class="carousel-item bg-success text-white p-5 text-center">
+        <h1 class="display-4 fw-bold">White Lilies</h1>
+        <p class="lead">Pure and sweet scented flowers.</p>
+        <a href="https://google.com" target="_blank" class="btn btn-outline-dark" id="myLink">Goooo</a>
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <div id="petalContainer" class="position-fixed top-0 start-0 w-100 h-100 pointer-events-none"></div>
+
+  <div class="container my-5 text-center">
+    
+
+    <div class="row g-4">
+      
+      <div class="col-12 col-md-4">
+        <div class="rounded-circle bg-danger text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 140px; height: 140px; font-size: 50px;">
+         🥀
+        </div>
+        <h2 class="text-warning">Red Rose</h2>
+        <p>Classic red roses with amazing smell and color.</p>
+        <button class="btn btn-danger w-100" id="rainFlowersBtn">Rain Flowers 🌸</button>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="rounded-circle bg-warning text-dark d-inline-flex align-items-center justify-content-center mb-3" style="width: 140px; height: 140px; font-size: 50px;">
+          🌻
+        </div>
+        <h2 class="text-warning">Sunflower</h2>
+        <p>Bright yellow flowers that turn to the sun.</p>
+        <button class="btn btn-warning w-100" id="addListBtn">Show List</button>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="rounded-circle bg-info text-dark d-inline-flex align-items-center justify-content-center mb-3" style="width: 140px; height: 140px; font-size: 50px;">
+          🌷
+        </div>
+        <h2 class="text-warning">Tulip</h2>
+        <p>Pretty spring flowers in many colors.</p>
+        <button class="btn btn-info w-100" id="bgBtn">Change Background</button>
+      </div>
+
+    </div>
+     <br><hr><br>
+    
+<div class="container mt-5 pt-4">
+  <div class="row align-items-center featurette">
+    
+    <div class="col-md-7">
+      <h2 class="featurette-heading fw-normal lh-1" id="featuretteHeading1">
+        First featurette heading. <span class="text-light">It’ll blow your mind.</span>
+      </h2>
+      <p class="lead text-light mt-3">
+        Some great placeholder content for the first featurette here. Imagine some exciting prose here.
+      </p>
+    </div>
+
+    
+    <div class="col-md-5 p-5">
+      <img src="548274175_122183665682339575_7179701398889108442_n.jpg" class="img-fluid img-thumbnail rounded shadow-lg" alt="500x500 Placeholder" id="featuretteImg1">
+    </div>
+
+  </div>
+</div>
+
+<br><hr><br>
+
+<div class="container mt-5 pt-4">
+  <div class="row align-items-center featurette">
+    
+    <div class="col-md-5 p-5">
+      <img src="colorful-flower-heart-stockcake.jpg" class="img-fluid img-thumbnail rounded shadow-lg" alt="500x500 Placeholder" id="featuretteImg2">
+    </div>
+
+    <div class="col-md-7">
+      <h2 class="featurette-heading fw-normal lh-1" id="featuretteHeading2">
+        Second featurette heading. <span class="text-light">It’ll blow your mind.</span>
+      </h2>
+      <p class="lead text-light mt-3">
+        Some great placeholder content for the first featurette here. Imagine some exciting prose here.
+      </p>
+    </div>
+
+  </div>
+</div>
+<br><hr><br>
+
+<div class="container mt-5 pt-4">
+  <div class="custom-featurette-flex">
+   
+    <div class="text-content">
+      <h2 class="featurette-heading fw-normal lh-1">
+        Third featurette heading. <span class="text-light">It’ll blow your mind.</span>
+      </h2>
+      <p class="lead text-light mt-3">
+        Some great placeholder content for the first featurette here. Imagine some exciting prose here.
+      </p>
+    </div>
+
+    <div class="image-content">
+      <div class="img-zoom-wrapper">
+        <img src="Screenshot 2026-08-02 005716.jpg" class="img-fluid rounded img-thumbnail shadow-lg" alt="500x500 Placeholder">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
