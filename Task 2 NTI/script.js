@@ -16,9 +16,10 @@ if (movingTitle) {
     }
   }, 800);
 }
-var calcBtn = document.querySelector('#calcBtn');
-var hoverBtn = document.querySelector('#hoverBtn');
 var myLink = document.querySelector('#myLink');
+myLink.addEventListener('click', function() {
+    alert('Leave site?');
+});
 
 var rainFlowersBtn = document.querySelector('#rainFlowersBtn');
 
